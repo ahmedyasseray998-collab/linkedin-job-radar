@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at_utc": "2026-11-28T21:36:51Z",
+  "updated_at_utc": "2026-11-29T03:00:22Z",
   "retention_hours": 168,
   "runs": [
     {
@@ -160218,18 +160218,258 @@
         "remote_candidates": 1,
         "relocation_candidates": 4
       }
+    },
+    {
+      "run_id": "20261129T023711Z",
+      "generated_at_utc": "2026-11-29T02:58:16Z",
+      "health": "healthy_with_lane_warnings",
+      "warnings": [
+        "Low regional precision lane(s): remote_mena, remote_middle_east, remote_emea"
+      ],
+      "candidate_count": 8,
+      "audited_candidate_count": 432,
+      "mechanically_filtered_candidate_count": 295,
+      "delivery_audit": {
+        "input_candidates": 432,
+        "delivery_candidates": 137,
+        "mechanically_filtered": 295,
+        "filtered_reasons": {
+          "no_it_evidence": 295
+        },
+        "annotation_counts": {
+          "closed_explicit": 0,
+          "explicit_eligibility_restriction": 11
+        },
+        "eligible_before_caps": {
+          "local": 1,
+          "remote": 119,
+          "relocation": 17
+        },
+        "capped_reasons": {},
+        "caps": {
+          "enabled": false,
+          "maximum": null
+        }
+      },
+      "delivery_policy_version": 17,
+      "parts": [
+        "output/runs/20261129T023711Z-audit-001.json",
+        "output/runs/20261129T023711Z-audit-002.json",
+        "output/runs/20261129T023711Z-audit-003.json",
+        "output/runs/20261129T023711Z-audit-004.json",
+        "output/runs/20261129T023711Z-audit-005.json",
+        "output/runs/20261129T023711Z-audit-006.json",
+        "output/runs/20261129T023711Z-audit-007.json",
+        "output/runs/20261129T023711Z-audit-008.json",
+        "output/runs/20261129T023711Z-audit-009.json",
+        "output/runs/20261129T023711Z-audit-010.json",
+        "output/runs/20261129T023711Z-audit-011.json",
+        "output/runs/20261129T023711Z-audit-012.json",
+        "output/runs/20261129T023711Z-audit-013.json",
+        "output/runs/20261129T023711Z-audit-014.json",
+        "output/runs/20261129T023711Z-audit-015.json",
+        "output/runs/20261129T023711Z-audit-016.json",
+        "output/runs/20261129T023711Z-audit-017.json",
+        "output/runs/20261129T023711Z-audit-018.json"
+      ],
+      "delivery_parts": [
+        {
+          "part_id": "20261129T023711Z-part-001-fe63777bec8e",
+          "path": "output/delivery/20261129T023711Z-part-001-fe63777bec8e.json",
+          "delivery_tier": "local",
+          "candidate_count": 1,
+          "job_ids": [
+            "4496053075"
+          ],
+          "job_ids_sha256": "fe63777bec8e2a57e5f83898f8196b78c61cb8ced420dacec905d5f639265634",
+          "compact_chars": 2409
+        },
+        {
+          "part_id": "20261129T023711Z-part-002-e8b7e69564f8",
+          "path": "output/delivery/20261129T023711Z-part-002-e8b7e69564f8.json",
+          "delivery_tier": "remote",
+          "candidate_count": 2,
+          "job_ids": [
+            "4495393487",
+            "4485165672"
+          ],
+          "job_ids_sha256": "e8b7e69564f801ff4c2dc0742faafe51d6bf8c4c8576d7baa22e6993772c4ae9",
+          "compact_chars": 6784
+        },
+        {
+          "part_id": "20261129T023711Z-part-003-502ace7917f7",
+          "path": "output/delivery/20261129T023711Z-part-003-502ace7917f7.json",
+          "delivery_tier": "remote",
+          "candidate_count": 1,
+          "job_ids": [
+            "4494261551"
+          ],
+          "job_ids_sha256": "502ace7917f7774e5c5d93161b57ae4553ac97c7478dae8ea9a3ac916345a163",
+          "compact_chars": 3211
+        },
+        {
+          "part_id": "20261129T023711Z-part-004-56319c7c3d2a",
+          "path": "output/delivery/20261129T023711Z-part-004-56319c7c3d2a.json",
+          "delivery_tier": "relocation",
+          "candidate_count": 2,
+          "job_ids": [
+            "4496054677",
+            "4495531572"
+          ],
+          "job_ids_sha256": "56319c7c3d2aaa15b78f77630451192fb380c53f8134a3959aa66438b7ccac17",
+          "compact_chars": 7751
+        },
+        {
+          "part_id": "20261129T023711Z-part-005-17a742304ad1",
+          "path": "output/delivery/20261129T023711Z-part-005-17a742304ad1.json",
+          "delivery_tier": "relocation",
+          "candidate_count": 2,
+          "job_ids": [
+            "4495383967",
+            "4495385776"
+          ],
+          "job_ids_sha256": "17a742304ad1d129c9462b51e6fde73b10bd41d44cf056f1268564d0e4a1c829",
+          "compact_chars": 5798
+        }
+      ],
+      "run_started_at_utc": "2026-11-29T02:37:11Z",
+      "run_finished_at_utc": "2026-11-29T02:58:16Z",
+      "lane_health": {
+        "egypt": {
+          "location": "Egypt",
+          "remote_filter": null,
+          "last_checked_at_utc": "2026-11-29T02:58:16Z",
+          "last_card_count": 10,
+          "last_search_errors": 0,
+          "consecutive_empty_runs": 0,
+          "last_nonempty_at_utc": "2026-11-29T02:58:16Z",
+          "status": "healthy"
+        },
+        "remote_egypt": {
+          "location": "Egypt",
+          "remote_filter": "remote",
+          "last_checked_at_utc": "2026-11-29T02:58:16Z",
+          "last_card_count": 0,
+          "last_search_errors": 0,
+          "consecutive_empty_runs": 1,
+          "last_nonempty_at_utc": "2026-11-28T21:35:12Z",
+          "status": "empty_observed"
+        },
+        "remote_mena": {
+          "location": "Worldwide",
+          "remote_filter": "remote",
+          "last_checked_at_utc": "2026-11-29T02:58:16Z",
+          "last_card_count": 156,
+          "last_search_errors": 0,
+          "consecutive_empty_runs": 0,
+          "last_nonempty_at_utc": "2026-11-29T02:58:16Z",
+          "status": "healthy"
+        },
+        "remote_middle_east": {
+          "location": "Worldwide",
+          "remote_filter": "remote",
+          "last_checked_at_utc": "2026-11-29T02:58:16Z",
+          "last_card_count": 157,
+          "last_search_errors": 0,
+          "consecutive_empty_runs": 0,
+          "last_nonempty_at_utc": "2026-11-29T02:58:16Z",
+          "status": "healthy"
+        },
+        "remote_emea": {
+          "location": "Worldwide",
+          "remote_filter": "remote",
+          "last_checked_at_utc": "2026-11-29T02:58:16Z",
+          "last_card_count": 154,
+          "last_search_errors": 0,
+          "consecutive_empty_runs": 0,
+          "last_nonempty_at_utc": "2026-11-29T02:58:16Z",
+          "status": "healthy"
+        },
+        "remote_worldwide": {
+          "location": "Worldwide",
+          "remote_filter": "remote",
+          "last_checked_at_utc": "2026-11-29T02:58:16Z",
+          "last_card_count": 127,
+          "last_search_errors": 0,
+          "consecutive_empty_runs": 0,
+          "last_nonempty_at_utc": "2026-11-29T02:58:16Z",
+          "status": "healthy"
+        }
+      },
+      "lane_quality": {
+        "egypt": {
+          "strategy": "broad_local",
+          "new_candidates": 10,
+          "regional_evidence_candidates": null,
+          "regional_precision": null
+        },
+        "remote_egypt": {
+          "strategy": "focused_remote_location",
+          "new_candidates": 0,
+          "regional_evidence_candidates": 0,
+          "regional_precision": null
+        },
+        "remote_mena": {
+          "strategy": "regional_keyword_remote",
+          "new_candidates": 154,
+          "regional_evidence_candidates": 0,
+          "regional_precision": 0.0
+        },
+        "remote_middle_east": {
+          "strategy": "regional_keyword_remote",
+          "new_candidates": 97,
+          "regional_evidence_candidates": 0,
+          "regional_precision": 0.0
+        },
+        "remote_emea": {
+          "strategy": "regional_keyword_remote",
+          "new_candidates": 95,
+          "regional_evidence_candidates": 0,
+          "regional_precision": 0.0
+        },
+        "remote_worldwide": {
+          "strategy": "focused_global_remote",
+          "new_candidates": 76,
+          "regional_evidence_candidates": null,
+          "regional_precision": null
+        }
+      },
+      "search_strategy_version": 13,
+      "integrity": {
+        "status": "validated",
+        "delivery_part_count": 5,
+        "candidate_count": 8
+      },
+      "targeting_policy_version": 17,
+      "targeting_audit": {
+        "input_lossless_candidates": 432,
+        "acknowledged_candidates_excluded": 0,
+        "selected_candidates": 8,
+        "deferred_candidates": 424,
+        "deferred_reasons": {
+          "country_specific_or_ambiguous_global_remote_eligibility": 1,
+          "explicit_location_work_authorization_or_clearance_block": 8,
+          "international_role_not_infrastructure_owned": 1,
+          "no_it_evidence": 295,
+          "nonremote_without_credible_relocation_path": 58,
+          "weak_core_infrastructure_evidence": 61
+        },
+        "protected_egypt_candidates": 1,
+        "remote_candidates": 3,
+        "relocation_candidates": 4
+      }
     }
   ],
   "backlog": {
-    "pending_run_count": 513,
-    "pending_part_count": 5627,
-    "pending_candidate_count": 10685,
-    "oldest_candidate_age_minutes": 118358,
+    "pending_run_count": 514,
+    "pending_part_count": 5632,
+    "pending_candidate_count": 10693,
+    "oldest_candidate_age_minutes": 118682,
     "warning": true
   },
   "integrity": {
     "status": "validated",
-    "validated_parts": 5627,
+    "validated_parts": 5632,
     "removed_acknowledged_parts": 0,
     "removed_acknowledged_jobs": 0,
     "acknowledgement_granularity": "part_with_candidate_receipt_support"
