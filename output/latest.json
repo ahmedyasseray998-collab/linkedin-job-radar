@@ -1,72 +1,73 @@
 {
   "schema_version": 9,
   "config_version": 17,
-  "run_id": "20261206T205531Z",
-  "run_started_at_utc": "2026-12-06T20:55:31Z",
-  "generated_at_utc": "2026-12-06T21:20:49Z",
-  "health": "healthy_with_lane_warnings",
+  "run_id": "20261207T025234Z",
+  "run_started_at_utc": "2026-12-07T02:52:34Z",
+  "generated_at_utc": "2026-12-07T03:21:07Z",
+  "health": "degraded",
   "warnings": [
+    "1 exact-detail request(s) failed and remain unseen so they can retry next run",
     "Low regional precision lane(s): remote_mena, remote_middle_east, remote_emea"
   ],
   "lane_health": {
     "egypt": {
       "location": "Egypt",
       "remote_filter": null,
-      "last_checked_at_utc": "2026-12-06T21:20:49Z",
-      "last_card_count": 21,
+      "last_checked_at_utc": "2026-12-07T03:21:07Z",
+      "last_card_count": 7,
       "last_search_errors": 0,
       "consecutive_empty_runs": 0,
-      "last_nonempty_at_utc": "2026-12-06T21:20:49Z",
+      "last_nonempty_at_utc": "2026-12-07T03:21:07Z",
       "status": "healthy"
     },
     "remote_egypt": {
       "location": "Egypt",
       "remote_filter": "remote",
-      "last_checked_at_utc": "2026-12-06T21:20:49Z",
-      "last_card_count": 6,
+      "last_checked_at_utc": "2026-12-07T03:21:07Z",
+      "last_card_count": 2,
       "last_search_errors": 0,
       "consecutive_empty_runs": 0,
-      "last_nonempty_at_utc": "2026-12-06T21:20:49Z",
+      "last_nonempty_at_utc": "2026-12-07T03:21:07Z",
       "status": "healthy"
     },
     "remote_mena": {
       "location": "Worldwide",
       "remote_filter": "remote",
-      "last_checked_at_utc": "2026-12-06T21:20:49Z",
-      "last_card_count": 136,
+      "last_checked_at_utc": "2026-12-07T03:21:07Z",
+      "last_card_count": 151,
       "last_search_errors": 0,
       "consecutive_empty_runs": 0,
-      "last_nonempty_at_utc": "2026-12-06T21:20:49Z",
+      "last_nonempty_at_utc": "2026-12-07T03:21:07Z",
       "status": "healthy"
     },
     "remote_middle_east": {
       "location": "Worldwide",
       "remote_filter": "remote",
-      "last_checked_at_utc": "2026-12-06T21:20:49Z",
-      "last_card_count": 151,
+      "last_checked_at_utc": "2026-12-07T03:21:07Z",
+      "last_card_count": 167,
       "last_search_errors": 0,
       "consecutive_empty_runs": 0,
-      "last_nonempty_at_utc": "2026-12-06T21:20:49Z",
+      "last_nonempty_at_utc": "2026-12-07T03:21:07Z",
       "status": "healthy"
     },
     "remote_emea": {
       "location": "Worldwide",
       "remote_filter": "remote",
-      "last_checked_at_utc": "2026-12-06T21:20:49Z",
-      "last_card_count": 156,
+      "last_checked_at_utc": "2026-12-07T03:21:07Z",
+      "last_card_count": 159,
       "last_search_errors": 0,
       "consecutive_empty_runs": 0,
-      "last_nonempty_at_utc": "2026-12-06T21:20:49Z",
+      "last_nonempty_at_utc": "2026-12-07T03:21:07Z",
       "status": "healthy"
     },
     "remote_worldwide": {
       "location": "Worldwide",
       "remote_filter": "remote",
-      "last_checked_at_utc": "2026-12-06T21:20:49Z",
-      "last_card_count": 133,
+      "last_checked_at_utc": "2026-12-07T03:21:07Z",
+      "last_card_count": 149,
       "last_search_errors": 0,
       "consecutive_empty_runs": 0,
-      "last_nonempty_at_utc": "2026-12-06T21:20:49Z",
+      "last_nonempty_at_utc": "2026-12-07T03:21:07Z",
       "status": "healthy"
     }
   },
@@ -118,7 +119,7 @@
   "window_minutes": 180,
   "design": "Egypt-first broad discovery -> regional-keyword MENA/EMEA remote lanes -> focused worldwide remote -> exact detail fetch -> size-bounded integrity-checked GPT queue",
   "policy": {
-    "relevance_rejections": 232,
+    "relevance_rejections": 273,
     "closed_application_rejections": 0,
     "freshness_conflict_rejections": 0,
     "weak_keyword_rejections": 0,
@@ -126,20 +127,20 @@
     "principle": "Code removes only evidence-free search noise; closed, restricted, local, remote, and relocation IT candidates all reach ChatGPT with annotations"
   },
   "delivery_audit": {
-    "input_candidates": 424,
-    "delivery_candidates": 192,
-    "mechanically_filtered": 232,
+    "input_candidates": 451,
+    "delivery_candidates": 178,
+    "mechanically_filtered": 273,
     "filtered_reasons": {
-      "no_it_evidence": 232
+      "no_it_evidence": 273
     },
     "annotation_counts": {
       "closed_explicit": 0,
-      "explicit_eligibility_restriction": 20
+      "explicit_eligibility_restriction": 5
     },
     "eligible_before_caps": {
-      "local": 4,
-      "remote": 166,
-      "relocation": 22
+      "local": 1,
+      "remote": 162,
+      "relocation": 15
     },
     "capped_reasons": {},
     "caps": {
@@ -148,46 +149,46 @@
     }
   },
   "stats": {
-    "unique_live_cards": 603,
-    "already_seen": 179,
-    "detail_attempts": 424,
-    "details_fetched": 424,
-    "detail_failures": 0,
+    "unique_live_cards": 635,
+    "already_seen": 183,
+    "detail_attempts": 452,
+    "details_fetched": 451,
+    "detail_failures": 1,
     "detail_budget_skipped": 0,
     "closed_candidates_kept": 0,
     "freshness_conflicts_kept": 0,
-    "low_it_evidence_candidates_kept": 232,
-    "title_noise_candidates_kept": 45,
+    "low_it_evidence_candidates_kept": 273,
+    "title_noise_candidates_kept": 27,
     "search_errors": 0,
     "query_retry_recoveries": 0,
     "query_count": 37,
     "search_bucket_count": 94,
-    "review_candidates": 424,
-    "delivery_candidates": 192,
-    "mechanically_filtered_candidates": 232,
+    "review_candidates": 451,
+    "delivery_candidates": 178,
+    "mechanically_filtered_candidates": 273,
     "relevance_rejections": 0,
     "lane_stats": {
       "egypt": {
         "query_count": 37,
-        "unique_live_cards": 21,
-        "already_seen": 1,
-        "detail_attempts": 20,
-        "details_fetched": 20,
+        "unique_live_cards": 7,
+        "already_seen": 0,
+        "detail_attempts": 7,
+        "details_fetched": 7,
         "detail_failures": 0,
         "detail_budget_skipped": 0,
-        "review_candidates": 20,
+        "review_candidates": 7,
         "closed_candidates_kept": 0,
         "freshness_conflicts_kept": 0,
-        "low_it_evidence_candidates_kept": 16,
-        "title_noise_candidates_kept": 6,
+        "low_it_evidence_candidates_kept": 6,
+        "title_noise_candidates_kept": 2,
         "search_errors": 0,
         "query_retry_recoveries": 0,
         "relevance_rejections": 0
       },
       "remote_egypt": {
         "query_count": 13,
-        "unique_live_cards": 6,
-        "already_seen": 6,
+        "unique_live_cards": 2,
+        "already_seen": 2,
         "detail_attempts": 0,
         "details_fetched": 0,
         "detail_failures": 0,
@@ -203,68 +204,68 @@
       },
       "remote_mena": {
         "query_count": 9,
-        "unique_live_cards": 136,
-        "already_seen": 2,
-        "detail_attempts": 134,
-        "details_fetched": 134,
-        "detail_failures": 0,
+        "unique_live_cards": 151,
+        "already_seen": 1,
+        "detail_attempts": 150,
+        "details_fetched": 149,
+        "detail_failures": 1,
         "detail_budget_skipped": 0,
-        "review_candidates": 134,
+        "review_candidates": 149,
         "closed_candidates_kept": 0,
         "freshness_conflicts_kept": 0,
-        "low_it_evidence_candidates_kept": 86,
-        "title_noise_candidates_kept": 12,
+        "low_it_evidence_candidates_kept": 102,
+        "title_noise_candidates_kept": 11,
         "search_errors": 0,
         "query_retry_recoveries": 0,
         "relevance_rejections": 0
       },
       "remote_middle_east": {
         "query_count": 9,
-        "unique_live_cards": 151,
-        "already_seen": 66,
-        "detail_attempts": 85,
-        "details_fetched": 85,
+        "unique_live_cards": 167,
+        "already_seen": 68,
+        "detail_attempts": 99,
+        "details_fetched": 99,
         "detail_failures": 0,
         "detail_budget_skipped": 0,
-        "review_candidates": 85,
+        "review_candidates": 99,
         "closed_candidates_kept": 0,
         "freshness_conflicts_kept": 0,
-        "low_it_evidence_candidates_kept": 59,
-        "title_noise_candidates_kept": 7,
+        "low_it_evidence_candidates_kept": 73,
+        "title_noise_candidates_kept": 9,
         "search_errors": 0,
         "query_retry_recoveries": 0,
         "relevance_rejections": 0
       },
       "remote_emea": {
         "query_count": 9,
-        "unique_live_cards": 156,
-        "already_seen": 49,
-        "detail_attempts": 107,
-        "details_fetched": 107,
+        "unique_live_cards": 159,
+        "already_seen": 64,
+        "detail_attempts": 95,
+        "details_fetched": 95,
         "detail_failures": 0,
         "detail_budget_skipped": 0,
-        "review_candidates": 107,
+        "review_candidates": 95,
         "closed_candidates_kept": 0,
         "freshness_conflicts_kept": 0,
-        "low_it_evidence_candidates_kept": 63,
-        "title_noise_candidates_kept": 19,
+        "low_it_evidence_candidates_kept": 68,
+        "title_noise_candidates_kept": 5,
         "search_errors": 0,
         "query_retry_recoveries": 0,
         "relevance_rejections": 0
       },
       "remote_worldwide": {
         "query_count": 17,
-        "unique_live_cards": 133,
-        "already_seen": 55,
-        "detail_attempts": 78,
-        "details_fetched": 78,
+        "unique_live_cards": 149,
+        "already_seen": 48,
+        "detail_attempts": 101,
+        "details_fetched": 101,
         "detail_failures": 0,
         "detail_budget_skipped": 0,
-        "review_candidates": 78,
+        "review_candidates": 101,
         "closed_candidates_kept": 0,
         "freshness_conflicts_kept": 0,
-        "low_it_evidence_candidates_kept": 8,
-        "title_noise_candidates_kept": 1,
+        "low_it_evidence_candidates_kept": 24,
+        "title_noise_candidates_kept": 0,
         "search_errors": 0,
         "query_retry_recoveries": 0,
         "relevance_rejections": 0
@@ -277,10 +278,12 @@
       "pages_configured": 3,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 1,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -291,10 +294,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 1,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -305,10 +310,10 @@
       "pages_configured": 3,
       "pages_requested": 1,
       "page_counts": [
-        2
+        1
       ],
       "retry_page_counts": {},
-      "unique_cards": 2,
+      "unique_cards": 1,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -319,10 +324,10 @@
       "pages_configured": 3,
       "pages_requested": 1,
       "page_counts": [
-        2
+        1
       ],
       "retry_page_counts": {},
-      "unique_cards": 2,
+      "unique_cards": 1,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -333,10 +338,12 @@
       "pages_configured": 3,
       "pages_requested": 1,
       "page_counts": [
-        3
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 3,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -347,10 +354,12 @@
       "pages_configured": 3,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 1,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -375,10 +384,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 1,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -389,10 +400,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        2
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 2,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -403,10 +416,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        2
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 2,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -417,10 +432,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        3
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 3,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -431,10 +448,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 1,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -445,10 +464,10 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        3
+        1
       ],
       "retry_page_counts": {},
-      "unique_cards": 3,
+      "unique_cards": 1,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -475,10 +494,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 1,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -489,10 +510,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        2
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 2,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -503,10 +526,10 @@
       "pages_configured": 3,
       "pages_requested": 1,
       "page_counts": [
-        4
+        2
       ],
       "retry_page_counts": {},
-      "unique_cards": 4,
+      "unique_cards": 2,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -517,10 +540,10 @@
       "pages_configured": 3,
       "pages_requested": 1,
       "page_counts": [
-        4
+        1
       ],
       "retry_page_counts": {},
-      "unique_cards": 4,
+      "unique_cards": 1,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -528,6 +551,50 @@
     },
     {
       "query": "IT Support",
+      "pages_configured": 3,
+      "pages_requested": 1,
+      "page_counts": [
+        0
+      ],
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
+      "errors": 0,
+      "lane": "egypt",
+      "search_location": "Egypt",
+      "remote_filter": null
+    },
+    {
+      "query": "Information Technology",
+      "pages_configured": 4,
+      "pages_requested": 1,
+      "page_counts": [
+        2
+      ],
+      "retry_page_counts": {},
+      "unique_cards": 2,
+      "errors": 0,
+      "lane": "egypt",
+      "search_location": "Egypt",
+      "remote_filter": null
+    },
+    {
+      "query": "IT",
+      "pages_configured": 4,
+      "pages_requested": 1,
+      "page_counts": [
+        2
+      ],
+      "retry_page_counts": {},
+      "unique_cards": 2,
+      "errors": 0,
+      "lane": "egypt",
+      "search_location": "Egypt",
+      "remote_filter": null
+    },
+    {
+      "query": "ICT",
       "pages_configured": 3,
       "pages_requested": 1,
       "page_counts": [
@@ -541,56 +608,14 @@
       "remote_filter": null
     },
     {
-      "query": "Information Technology",
-      "pages_configured": 4,
-      "pages_requested": 1,
-      "page_counts": [
-        7
-      ],
-      "retry_page_counts": {},
-      "unique_cards": 7,
-      "errors": 0,
-      "lane": "egypt",
-      "search_location": "Egypt",
-      "remote_filter": null
-    },
-    {
-      "query": "IT",
-      "pages_configured": 4,
-      "pages_requested": 1,
-      "page_counts": [
-        7
-      ],
-      "retry_page_counts": {},
-      "unique_cards": 7,
-      "errors": 0,
-      "lane": "egypt",
-      "search_location": "Egypt",
-      "remote_filter": null
-    },
-    {
-      "query": "ICT",
-      "pages_configured": 3,
-      "pages_requested": 1,
-      "page_counts": [
-        7
-      ],
-      "retry_page_counts": {},
-      "unique_cards": 7,
-      "errors": 0,
-      "lane": "egypt",
-      "search_location": "Egypt",
-      "remote_filter": null
-    },
-    {
       "query": "VMware",
       "pages_configured": 1,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
       "retry_page_counts": {},
-      "unique_cards": 1,
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -615,10 +640,10 @@
       "pages_configured": 1,
       "pages_requested": 1,
       "page_counts": [
-        10
+        5
       ],
       "retry_page_counts": {},
-      "unique_cards": 10,
+      "unique_cards": 5,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -629,10 +654,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        2
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 2,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -657,10 +684,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 1,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -671,10 +700,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        2
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 2,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -685,10 +716,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        2
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 2,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -699,10 +732,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        2
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 2,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -713,10 +748,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 1,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -775,10 +812,10 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        5
+        1
       ],
       "retry_page_counts": {},
-      "unique_cards": 5,
+      "unique_cards": 1,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -787,13 +824,12 @@
     {
       "query": "Technical Support",
       "pages_configured": 2,
-      "pages_requested": 2,
+      "pages_requested": 1,
       "page_counts": [
-        10,
-        1
+        2
       ],
       "retry_page_counts": {},
-      "unique_cards": 11,
+      "unique_cards": 2,
       "errors": 0,
       "lane": "egypt",
       "search_location": "Egypt",
@@ -801,6 +837,22 @@
     },
     {
       "query": "System Administrator",
+      "pages_configured": 2,
+      "pages_requested": 1,
+      "page_counts": [
+        0
+      ],
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
+      "errors": 0,
+      "lane": "remote_egypt",
+      "search_location": "Egypt",
+      "remote_filter": "remote"
+    },
+    {
+      "query": "Systems Engineer",
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
@@ -814,28 +866,16 @@
       "remote_filter": "remote"
     },
     {
-      "query": "Systems Engineer",
-      "pages_configured": 2,
-      "pages_requested": 1,
-      "page_counts": [
-        2
-      ],
-      "retry_page_counts": {},
-      "unique_cards": 2,
-      "errors": 0,
-      "lane": "remote_egypt",
-      "search_location": "Egypt",
-      "remote_filter": "remote"
-    },
-    {
       "query": "Infrastructure Engineer",
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        3
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 3,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "remote_egypt",
       "search_location": "Egypt",
@@ -860,10 +900,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        2
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 2,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "remote_egypt",
       "search_location": "Egypt",
@@ -874,10 +916,12 @@
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        3
+        0
       ],
-      "retry_page_counts": {},
-      "unique_cards": 3,
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
       "errors": 0,
       "lane": "remote_egypt",
       "search_location": "Egypt",
@@ -885,6 +929,22 @@
     },
     {
       "query": "IT Support Engineer",
+      "pages_configured": 2,
+      "pages_requested": 1,
+      "page_counts": [
+        0
+      ],
+      "retry_page_counts": {
+        "1": 0
+      },
+      "unique_cards": 0,
+      "errors": 0,
+      "lane": "remote_egypt",
+      "search_location": "Egypt",
+      "remote_filter": "remote"
+    },
+    {
+      "query": "Technical Support Engineer",
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
@@ -898,28 +958,14 @@
       "remote_filter": "remote"
     },
     {
-      "query": "Technical Support Engineer",
-      "pages_configured": 2,
-      "pages_requested": 1,
-      "page_counts": [
-        3
-      ],
-      "retry_page_counts": {},
-      "unique_cards": 3,
-      "errors": 0,
-      "lane": "remote_egypt",
-      "search_location": "Egypt",
-      "remote_filter": "remote"
-    },
-    {
       "query": "IT Specialist",
       "pages_configured": 2,
       "pages_requested": 1,
       "page_counts": [
-        4
+        1
       ],
       "retry_page_counts": {},
-      "unique_cards": 4,
+      "unique_cards": 1,
       "errors": 0,
       "lane": "remote_egypt",
       "search_location": "Egypt",
@@ -962,10 +1008,10 @@
       "pages_configured": 1,
       "pages_requested": 1,
       "page_counts": [
-        1
+        0
       ],
       "retry_page_counts": {},
-      "unique_cards": 1,
+      "unique_cards": 0,
       "errors": 0,
       "lane": "remote_egypt",
       "search_location": "Egypt",
@@ -1652,12 +1698,18 @@
       "remote_filter": "remote"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "stage": "detail",
+      "job_id": "4498037638",
+      "error": "{\"error\":\"Job not found\",\"code\":\"NOT_FOUND\"}"
+    }
+  ],
   "review_candidates": [],
   "delivery_candidates": [],
   "new_matches": [],
   "search_strategy_version": 17,
-  "run_finished_at_utc": "2026-12-06T21:20:49Z",
+  "run_finished_at_utc": "2026-12-07T03:21:07Z",
   "effective_delivery_config": {
     "local_candidates_per_part": 1,
     "maximum_nonlocal_candidates_per_part": 8,
@@ -1667,7 +1719,7 @@
   "lane_quality": {
     "egypt": {
       "strategy": "broad_local",
-      "new_candidates": 20,
+      "new_candidates": 7,
       "regional_evidence_candidates": null,
       "regional_precision": null
     },
@@ -1679,25 +1731,25 @@
     },
     "remote_mena": {
       "strategy": "regional_keyword_remote",
-      "new_candidates": 134,
+      "new_candidates": 149,
       "regional_evidence_candidates": 1,
       "regional_precision": 0.007
     },
     "remote_middle_east": {
       "strategy": "regional_keyword_remote",
-      "new_candidates": 85,
+      "new_candidates": 99,
       "regional_evidence_candidates": 0,
       "regional_precision": 0.0
     },
     "remote_emea": {
       "strategy": "regional_keyword_remote",
-      "new_candidates": 107,
+      "new_candidates": 95,
       "regional_evidence_candidates": 0,
       "regional_precision": 0.0
     },
     "remote_worldwide": {
       "strategy": "focused_global_remote",
-      "new_candidates": 78,
+      "new_candidates": 101,
       "regional_evidence_candidates": null,
       "regional_precision": null
     }
@@ -1710,10 +1762,10 @@
     "remote_emea"
   ],
   "delivery_queue": {
-    "pending_run_count": 530,
-    "pending_part_count": 5950,
-    "pending_candidate_count": 11249,
-    "oldest_candidate_age_minutes": 129864,
+    "pending_run_count": 531,
+    "pending_part_count": 5956,
+    "pending_candidate_count": 11261,
+    "oldest_candidate_age_minutes": 130224,
     "warning": true,
     "index": "output/pending_runs.json",
     "compact_parts": "output/delivery",
@@ -1723,16 +1775,16 @@
     "acknowledgement_granularity": "single-job Egypt parts; compact content-addressed parts elsewhere",
     "integrity": {
       "status": "validated",
-      "validated_parts": 5950,
+      "validated_parts": 5956,
       "removed_acknowledged_parts": 0,
       "removed_acknowledged_jobs": 0,
       "acknowledgement_granularity": "part_with_candidate_receipt_support"
     },
-    "as_of_utc": "2026-12-06T21:22:22.243284Z"
+    "as_of_utc": "2026-12-07T03:22:29.129780Z"
   },
   "candidate_payload": {
-    "candidate_count": 18,
-    "audited_candidate_count": 424,
+    "candidate_count": 12,
+    "audited_candidate_count": 451,
     "compact_delivery_index": "output/pending_runs.json",
     "lossless_records": "output/runs",
     "note": "Egypt IT candidates are protected. Remote candidates require job-level Egypt/MENA/EMEA/Africa/global scope; on-site and hybrid roles are kept separate as relocation leads. Legacy lossless candidates are retargeted before old packet acknowledgements can remove their archive. Deferred decisions are persisted even when a run has zero active candidates, and reviewed packet receipts are promoted to durable per-job receipts."
@@ -1743,42 +1795,41 @@
     "principle": "Protect every Egypt IT candidate; require job-level regional or eligibility evidence internationally; preserve deferral counts."
   },
   "targeting_audit": {
-    "run_id": "20261206T205531Z",
-    "input_lossless_candidates": 424,
+    "run_id": "20261207T025234Z",
+    "input_lossless_candidates": 451,
     "acknowledged_candidates_excluded": 0,
-    "selected_candidates": 18,
-    "deferred_candidates": 406,
+    "selected_candidates": 12,
+    "deferred_candidates": 439,
     "deferred_reasons": {
-      "country_specific_or_ambiguous_global_remote_eligibility": 7,
-      "explicit_location_work_authorization_or_clearance_block": 13,
-      "explicit_no_relocation_or_sponsorship": 4,
-      "international_role_not_infrastructure_owned": 4,
-      "no_it_evidence": 232,
-      "nonremote_without_credible_relocation_path": 94,
-      "weak_core_infrastructure_evidence": 52
+      "country_specific_or_ambiguous_global_remote_eligibility": 3,
+      "explicit_location_work_authorization_or_clearance_block": 4,
+      "international_role_not_infrastructure_owned": 3,
+      "no_it_evidence": 273,
+      "nonremote_without_credible_relocation_path": 101,
+      "weak_core_infrastructure_evidence": 55
     },
-    "protected_egypt_candidates": 4,
-    "remote_candidates": 3,
+    "protected_egypt_candidates": 1,
+    "remote_candidates": 0,
     "relocation_candidates": 11
   },
   "targeting_backlog_totals": {
-    "input_lossless_candidates": 222528,
+    "input_lossless_candidates": 222979,
     "acknowledged_candidates_excluded": 214,
-    "selected_candidates": 15153,
-    "deferred_candidates": 207161,
-    "protected_egypt_candidates": 2784,
+    "selected_candidates": 15165,
+    "deferred_candidates": 207600,
+    "protected_egypt_candidates": 2785,
     "remote_candidates": 2379,
-    "relocation_candidates": 9990
+    "relocation_candidates": 10001
   },
   "health_components": {
-    "discovery": "healthy_with_lane_warnings",
+    "discovery": "degraded",
     "targeting": "healthy_with_state_warning",
     "queue": "healthy_with_backlog_warning",
     "publish": "verify_workflow_conclusion",
     "publish_source_of_truth": "GitHub Actions conclusion plus published main commit",
-    "publication_workflow_url": "https://github.com/ahmedyasseray998-collab/linkedin-job-radar/actions/runs/47700461052"
+    "publication_workflow_url": "https://github.com/ahmedyasseray998-collab/linkedin-job-radar/actions/runs/47738324206"
   },
-  "overall_pre_publish_health": "healthy_with_warnings",
+  "overall_pre_publish_health": "degraded",
   "receipt_promotion": {
     "manual_receipt_present": false,
     "part_receipts_merged": 0,
@@ -1787,16 +1838,16 @@
   },
   "pre_scan_retarget": {
     "targeting_policy_version": 17,
-    "runs_considered": 529,
-    "input_lossless_candidates": 222104,
+    "runs_considered": 530,
+    "input_lossless_candidates": 222528,
     "acknowledged_candidates_excluded": 214,
-    "selected_candidates": 15135,
-    "deferred_candidates": 206755,
-    "protected_egypt_candidates": 2780,
-    "remote_candidates": 2376,
-    "relocation_candidates": 9979,
-    "pending_candidate_count": 11231,
-    "pending_part_count": 5938,
+    "selected_candidates": 15153,
+    "deferred_candidates": 207161,
+    "protected_egypt_candidates": 2784,
+    "remote_candidates": 2379,
+    "relocation_candidates": 9990,
+    "pending_candidate_count": 11249,
+    "pending_part_count": 5950,
     "integrity_status": "validated",
     "seen_decisions": {
       "captured": 0,
@@ -1809,167 +1860,117 @@
   },
   "seen_lifecycle": {
     "before_scan": {
-      "released_deferred_job_count": 159,
+      "released_deferred_job_count": 109,
       "released_deferred_job_ids": [
-        "4498950764",
-        "4443624314",
-        "4466087696",
-        "4498947933",
-        "4496299827",
-        "4496404454",
-        "4474522504",
-        "4497796325",
-        "4497779991",
-        "4497784767",
-        "4465687092",
-        "4457303496",
-        "4473167689",
-        "4491227856",
-        "4498946954",
-        "4491077481",
-        "4498972027",
-        "4475000091",
-        "4498954810",
-        "4456293314",
-        "4456929659",
-        "4475024591",
-        "4453846474",
-        "4475080402",
-        "4483157289",
-        "4496412177",
-        "4496405394",
-        "4496611350",
-        "4369541360",
-        "4498961715",
-        "4432696520",
-        "4496408342",
-        "4496414082",
-        "4489336955",
-        "4497784552",
-        "4482882406",
-        "4498955903",
-        "4497796336",
-        "4498960645",
-        "4481913455",
-        "4498947885",
-        "4465827756",
-        "4481938992",
-        "4497734562",
-        "4489345574",
-        "4497791297",
-        "4435651705",
-        "4474792348",
-        "4465804142",
-        "4383539210",
-        "4498949976",
-        "4446438808",
-        "4446431792",
-        "4496402458",
-        "4474504646",
-        "4474501765",
-        "4496601772",
-        "4483141185",
-        "4498962646",
-        "4497785807",
-        "4446350763",
-        "4410470950",
-        "4455921151",
-        "4496199723",
-        "4497799232",
-        "4464284830",
-        "4455902204",
-        "4498965561",
-        "4473152701",
+        "4497794888",
+        "4498003561",
+        "4496406683",
+        "4496416472",
+        "4498996083",
+        "4496407700",
+        "4498974579",
+        "4498976996",
+        "4496412671",
+        "4498980473",
+        "4498992518",
+        "4497788979",
+        "4474776200",
+        "4498986334",
+        "4481938685",
+        "4498991243",
+        "4498989283",
+        "4496412597",
+        "4498984839",
+        "4498978835",
+        "4481983993",
+        "4498994103",
+        "4498008211",
+        "4498992071",
+        "4497798764",
+        "4498990574",
+        "4483387407",
+        "4456094595",
+        "4456052519",
+        "4456370648",
+        "4498012183",
+        "4498014121",
+        "4498996003",
+        "4498990571",
+        "4498986663",
+        "4498980832",
+        "4498981847",
+        "4498982832",
+        "4498997051",
+        "4498989593",
+        "4498990595",
+        "4498977809",
+        "4496405849",
+        "4490205084",
+        "4498980825",
+        "4466305495",
+        "4498986183",
+        "4498999065",
+        "4496415346",
+        "4430526815",
+        "4498008278",
+        "4497798766",
+        "4496163869",
         "4470918874",
-        "4496196664",
-        "4496610341",
-        "4497756493",
-        "4496192999",
-        "4489680842",
-        "4481002499",
-        "4481007301",
-        "4496410329",
-        "4470025471",
-        "4481008272",
-        "4496408359",
-        "4474577524",
-        "4488387405",
-        "4482878501",
-        "4437081103",
-        "4449376122",
-        "4472577593",
-        "4463468919",
-        "4497789550",
-        "4498004004",
-        "4481027411",
-        "4475060264",
-        "4271779183",
-        "4418259639",
-        "4401335016",
-        "4329461808",
-        "4489382080",
-        "4498960657",
-        "4437082087",
-        "4498968481",
-        "4497788539",
-        "4491212054",
-        "4463953883",
-        "4438276824",
-        "4498953762",
-        "4498003050",
-        "4496193986",
-        "4445096291",
-        "4491075556",
-        "4453877686",
-        "4466326702",
-        "4497791553",
-        "4463034258",
-        "4465880303",
-        "4498003036",
-        "4475011812",
-        "4497783810",
-        "4481027412",
-        "4497788550",
-        "4498004025",
-        "4498968294",
-        "4498969219",
-        "4496603654",
-        "4489369506",
-        "4496320935",
-        "4481684771",
-        "4466070119",
-        "4481680843",
-        "4497790545",
-        "4497795329",
-        "4496417001",
-        "4463065549",
-        "4446589441",
-        "4456271774",
-        "4497794374",
-        "4456260780",
-        "4481044521",
-        "4463048641",
-        "4481041601",
-        "4455908148",
-        "4474146365",
-        "4497794217",
-        "4497787443",
-        "4463966150",
-        "4474767717",
-        "4498959691",
-        "4446737107",
-        "4498968292",
-        "4498956806",
-        "4474796163",
-        "4491095831",
-        "4475325598",
-        "4463491830",
-        "4475082410",
-        "4376624430",
-        "4491633180",
-        "4475066226",
-        "4475058537",
-        "4497785532"
+        "4498974977",
+        "4498975584",
+        "4497795711",
+        "4498974828",
+        "4498844595",
+        "4498974810",
+        "4496641871",
+        "4498017066",
+        "4498004550",
+        "4491234497",
+        "4498983868",
+        "4496641869",
+        "4439891734",
+        "4496646697",
+        "4496413657",
+        "4489389618",
+        "4496412585",
+        "4483326963",
+        "4498990640",
+        "4496655347",
+        "4498981897",
+        "4498007466",
+        "4498974896",
+        "4498985637",
+        "4498987566",
+        "4496409792",
+        "4498981813",
+        "4498984733",
+        "4498988688",
+        "4494077350",
+        "4473809836",
+        "4474572271",
+        "4444596845",
+        "4465838877",
+        "4469435863",
+        "4483147464",
+        "4428704904",
+        "4489885894",
+        "4498983811",
+        "4318717645",
+        "4498993275",
+        "4489380742",
+        "4498004492",
+        "4497794865",
+        "4475319202",
+        "4444581982",
+        "4498984857",
+        "4186271779",
+        "4498977882",
+        "4497797842",
+        "4498004456",
+        "4465659028",
+        "4473824270",
+        "4473832003",
+        "4498012194"
       ],
       "retargeted_legacy_run_count": 0,
       "retargeted_legacy_run_ids": [],
@@ -1977,28 +1978,28 @@
       "promoted_reported_job_ids": []
     },
     "decision_capture": {
-      "captured": 424,
-      "queued": 18,
+      "captured": 451,
+      "queued": 12,
       "acknowledged": 0,
-      "deferred": 406,
+      "deferred": 439,
       "anomaly": 0,
       "missing_seen_record": 0
     },
     "after_targeting": {
-      "queued": 7176,
-      "acknowledged": 1302,
-      "deferred": 6643,
-      "missing_seen_record": 207407
+      "queued": 7118,
+      "acknowledged": 1281,
+      "deferred": 6901,
+      "missing_seen_record": 207679
     }
   },
   "execution_mode": "normal",
   "egypt_query_defaults_unchanged": true,
   "catchup_released_unreviewed_egypt_seen_records": 0,
   "scan_time_backlog": {
-    "pending_run_count": 530,
-    "pending_part_count": 5950,
-    "pending_candidate_count": 11249,
-    "oldest_candidate_age_minutes": 129862,
+    "pending_run_count": 531,
+    "pending_part_count": 5956,
+    "pending_candidate_count": 11261,
+    "oldest_candidate_age_minutes": 130223,
     "warning": true,
     "index": "output/pending_runs.json",
     "compact_parts": "output/delivery",
@@ -2008,11 +2009,11 @@
     "acknowledgement_granularity": "single-job Egypt parts; compact content-addressed parts elsewhere",
     "integrity": {
       "status": "validated",
-      "validated_parts": 5950,
+      "validated_parts": 5956,
       "removed_acknowledged_parts": 0,
       "removed_acknowledged_jobs": 0,
       "acknowledgement_granularity": "part_with_candidate_receipt_support"
     }
   },
-  "queue_status_updated_at_utc": "2026-12-06T21:22:22.243284Z"
+  "queue_status_updated_at_utc": "2026-12-07T03:22:29.129780Z"
 }
